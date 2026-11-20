@@ -45,6 +45,7 @@ TOC
 <div>
 
 7. [Linking & ECF I](https://firefly-lh.github.io/ICS-Fall26-Slides/07-Linking_ECF_1/)
+8. [ECF II](https://firefly-lh.github.io/ICS-Fall26-Slides/08-ECF_2/)
 
 </div>
 </div>
