@@ -48,6 +48,7 @@ TOC
 8. [ECF II](https://firefly-lh.github.io/ICS-Fall26-Slides/08-ECF_2/)
 9. [System IO & VM I](https://firefly-lh.github.io/ICS-Fall26-Slides/09-System_IO_VM_1/)
 10. [VM II & DMA](https://firefly-lh.github.io/ICS-Fall26-Slides/10-VM_2_DMA/)
+11. [Network](https://firefly-lh.github.io/ICS-Fall26-Slides/11-Network/)
 
 </div>
 </div>

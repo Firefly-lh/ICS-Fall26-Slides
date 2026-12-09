@@ -75,6 +75,9 @@ jobs:
       - name: Build for Chapter 10
         run: nr build 10-VM_2_DMA.md --base /${{github.event.repository.name}}/10-VM_2_DMA/ --out dist/10-VM_2_DMA --with-clicks
 
+      - name: Build for Chapter 11
+        run: nr build 11-Network.md --base /${{github.event.repository.name}}/11-Network/ --out dist/11-Network --with-clicks
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
