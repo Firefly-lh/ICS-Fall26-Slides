@@ -1,7 +1,7 @@
 ---
 theme: academic
 highlighter: shiki
-title: 12-Computer Network
+title: 11-Computer Network
 info: |
   ICS 2025 Fall Slides
   Inspired by Arthals
@@ -16,7 +16,7 @@ mdc: true
 layout: cover
 ---
 
-# 12-Computer Network
+# 11-Computer Network
 
 信息与计算科学 连昊
 
