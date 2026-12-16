@@ -78,6 +78,9 @@ jobs:
       - name: Build for Chapter 11
         run: nr build 11-Network.md --base /${{github.event.repository.name}}/11-Network/ --out dist/11-Network --with-clicks
 
+      - name: Build for Chapter 12
+        run: nr build 12-Concurrent.md --base /${{github.event.repository.name}}/12-Concurrent/ --out dist/12-Concurrent --with-clicks
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
